@@ -1,0 +1,3 @@
+# Este projeto usa Shell Script - não requer Python
+# Mas pode usar para automação adicional
+paramiko==3.3.1
